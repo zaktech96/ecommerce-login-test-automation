@@ -1,6 +1,6 @@
 # Ecommerce Login Test Automation
 
-This project is a starter Playwright test automation suite for an ecommerce login journey. It is prepared for a Civil Service / HMCTS-style technical assessment and is intentionally name-blind.
+This project is a Playwright and TypeScript test automation submission for an ecommerce login journey.
 
 ## Tech Stack
 
@@ -38,6 +38,6 @@ Run the full Playwright test suite:
 npx playwright test
 ```
 
-## Name-Blind Recruitment Preparation
+## Recruitment Preparation
 
-This repository has been prepared for name-blind recruitment. It does not intentionally include candidate names, personal email addresses, phone numbers, portfolio links, LinkedIn links, personal GitHub handles, employer names, education institution names, or other identifying candidate information.
+The source code and README have been prepared without personal information.
